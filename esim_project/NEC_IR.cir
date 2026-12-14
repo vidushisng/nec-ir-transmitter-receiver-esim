@@ -1,0 +1,10 @@
+* NEC_IR (eSim netlist via kicad-cli kicadxml)
+* Sheet Name: /
+u1 net__u1_clk0 net__u1_rst0 net__u1_start0 0 net__u1_addr0 0 net__u1_addr0 net__u1_addr0 0 0 net__u1_addr0 0 0 0 net__u1_addr0 0 net__u1_addr0 net__u1_addr0 0 net__u1_inj_en0 0 0 0 net__u1_addr0 net__u1_addr0 net__u1_ir_out0 burst busy nec_tx
+u2 net__u1_clk0 net__u1_rst0 net__u1_ir_out0 a7 a6 a5 a4 a3 a2 a1 a0 c7 c6 c5 c4 c3 c2 c1 c0 valid err nec_rx
+v1 net__u1_clk0 0 pulse
+v2 net__u1_rst0 0 pulse
+v3 net__u1_start0 0 pulse
+v4 net__u1_inj_en0 0 pulse
+v5 net__u1_addr0 0 DC
+.end
